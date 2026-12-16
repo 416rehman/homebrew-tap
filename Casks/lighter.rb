@@ -1,6 +1,6 @@
 cask "lighter" do
-  version "1.0.2"
-  sha256 "9e719a52dcc7bac284c1bfbcbacd732bcedb5e0fa6fbd747007495f0f5b68267"
+  version "1.1.0"
+  sha256 "cebe13675ed7bf6ba122d67e28fcce24001467995247a68c141db5957f8802e3"
 
   url "https://github.com/416rehman/Lighter/releases/download/v#{version}/Lighter-#{version}-universal.dmg"
   name "Lighter"
